@@ -18,7 +18,7 @@ mongoose
     console.log("Error Mongodb connection");
   });
 
-app.use(restaurantRouter);
+app.use("/restaurants", restaurantRouter);
 
 app.listen(SERVER_PORT, () => {
   console.log("Server is running...");
